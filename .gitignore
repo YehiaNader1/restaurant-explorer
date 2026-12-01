@@ -225,3 +225,4 @@ __marimo__/
 # Local datasets and secret environment variables
 data/
 .env
+logs/
